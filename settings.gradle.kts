@@ -24,4 +24,3 @@ dependencyResolutionManagement {
 
 rootProject.name = "Guess the word"
 include(":app")
-include(":console")
